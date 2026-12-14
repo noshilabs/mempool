@@ -1,0 +1,30 @@
+{
+  "name": "noshi-mempool",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Litecoin Mempool: live Litecoin Core node, mempool, block inscriptions, MWEB, and ord index telemetry.",
+  "homepage": "https://mempool.noshi.cc",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/noshilabs/mempool.git"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "ni-netview": "./bin/ni-netview.js",
+    "noshi-mempool": "./bin/ni-netview.js"
+  },
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "start": "node bin/ni-netview.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "ni-protocol": "file:./packages/protocol"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
